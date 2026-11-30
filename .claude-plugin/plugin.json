@@ -1,0 +1,7 @@
+{
+  "name": "prompt-master",
+  "version": "0.1.0",
+  "description": "Промпт-мастер: переписывает черновик в поле ввода в сильный промпт перед отправкой",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
